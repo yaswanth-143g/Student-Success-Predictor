@@ -1,0 +1,18 @@
+# Runtime databases, logs, and retraining state
+data/users.db
+data/submitted_predictions.csv
+data/verified_outcomes.parquet
+data/auto_retrain_state.joblib
+
+# Processed feature tables & raw OULAD dataset
+data/processed/
+dataset/
+
+# Trained model artifacts
+models/*.joblib
+
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
